@@ -6,6 +6,8 @@ Dự án này là một hệ thống mô phỏng và điều khiển giao thông
 
 Hệ thống sử dụng **SUMO (Simulation of Urban MObility)** làm môi trường mô phỏng, trong khi bộ điều khiển trung tâm được xây dựng bằng **Python** để thực thi thuật toán, xử lý dữ liệu và ra quyết định trong thời gian thực.
 
+====== Test github trên linux ======
+
 ## 2. Kiến trúc hệ thống
 
 Hệ thống bao gồm các thành phần chính sau:
