@@ -1,0 +1,804 @@
+{
+  "metadata": {
+    "network_file": "grid4x4.net.xml",
+    "generated_at": "default",
+    "total_intersections": 12,
+    "total_traffic_lights": 12
+  },
+  "traffic_lights": {
+    "A0": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "A1": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "A2": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "A3": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "B0": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "B3": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "C0": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "C3": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "D0": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "D1": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "D2": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    },
+    "D3": {
+      "type": "static",
+      "phases": [
+        {
+          "duration": 33.00,
+          "state": "GGGGGGgggrrrrrrrrrGGGGGGgggrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "yyyyyygggrrrrrrrrryyyyyygggrrrrrrrrr"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrGGGrrrrrrrrrrrrrrrGGGrrrrrrrrr"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrryyyrrrrrrrrrrrrrrryyyrrrrrrrrr"
+        },
+        {
+          "duration": 33.00,
+          "state": "rrrrrrrrrGGGGGGgggrrrrrrrrrGGGGGGggg"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrryyyyyygggrrrrrrrrryyyyyyggg"
+        },
+        {
+          "duration": 6.00,
+          "state": "rrrrrrrrrrrrrrrGGGrrrrrrrrrrrrrrrGGG"
+        },
+        {
+          "duration": 3.00,
+          "state": "rrrrrrrrrrrrrrryyyrrrrrrrrrrrrrrryyy"
+        }
+      ],
+      "total_cycle": 90
+    }
+  },
+  "intersections": {
+    "A0": {
+      "id": "A0",
+      "traffic_light_id": "A0",
+      "type": "traffic_light", 
+      "x": 0.0,
+      "y": 0.0
+    },
+    "A1": {
+      "id": "A1",
+      "traffic_light_id": "A1",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "A2": {
+      "id": "A2",
+      "traffic_light_id": "A2",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "A3": {
+      "id": "A3",
+      "traffic_light_id": "A3",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "B0": {
+      "id": "B0",
+      "traffic_light_id": "B0",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "B3": {
+      "id": "B3",
+      "traffic_light_id": "B3",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "C0": {
+      "id": "C0",
+      "traffic_light_id": "C0",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "C3": {
+      "id": "C3",
+      "traffic_light_id": "C3",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "D0": {
+      "id": "D0",
+      "traffic_light_id": "D0",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "D1": {
+      "id": "D1",
+      "traffic_light_id": "D1",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "D2": {
+      "id": "D2",
+      "traffic_light_id": "D2",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    },
+    "D3": {
+      "id": "D3",
+      "traffic_light_id": "D3",
+      "type": "traffic_light",
+      "x": 0.0,
+      "y": 0.0
+    }
+  },
+  "optimization_parameters": {
+    "intersection_ids": [
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "B0",
+      "B3",
+      "C0",
+      "C3",
+      "D0",
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "theta_1": 1.0,
+    "theta_2": 1.0,
+    "default_cycle_length": 90,
+    "min_green_time": 15,
+    "max_green_time": 75,
+    "max_change": 10,
+    "intersection_data": {
+      "A0": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.7,
+            "queue_length": 15
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.9,
+              "queue_length": 8
+            }
+          ]
+        }
+      },
+      "A1": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.8,
+            "queue_length": 20
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 10
+            }
+          ]
+        }
+      },
+      "A2": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 20
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 10
+            }
+          ]
+        }
+      },
+      "A3": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 20
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 10
+            }
+          ]
+        }
+      },
+      "B0": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [0],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 20
+          },
+          "s": [
+            {
+              "phase_indices": [4],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 10
+            }
+          ]
+        }
+      },
+      "B3": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [0],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 20
+          },
+          "s": [
+            {
+              "phase_indices": [4],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 10
+            }
+          ]
+        }
+      },
+      "C0": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [0],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 20
+          },
+          "s": [
+            {
+              "phase_indices": [4],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 10
+            }
+          ]
+        }
+      },
+      "C3": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [0],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 12
+          },
+          "s": [
+            {
+              "phase_indices": [4],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 6
+            }
+          ]
+        }
+      },
+      "D0": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 12
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 6
+            }
+          ]
+        }
+      },
+      "D1": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 12
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 6
+            }
+          ]
+        }
+      },
+      "D2": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 12
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 6
+            }
+          ]
+        }
+      },
+      "D3": {
+        "cycle_length": 66,
+        "phases": {
+          "p": {
+            "phase_indices": [4],
+            "saturation_flow": 0.5,
+            "turn_in_ratio": 0.5,
+            "queue_length": 12
+          },
+          "s": [
+            {
+              "phase_indices": [0],
+              "saturation_flow": 0.5,
+              "turn_in_ratio": 0.5,
+              "queue_length": 6
+            }
+          ]
+        }
+      }
+    }
+  }
+}
